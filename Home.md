@@ -3,7 +3,7 @@ Testing git push from local to github wiki repo
 
 1.[Testing branch Push](#branch-push)
 
-2.[Citation](#ciation)
+2.[Citation](#citation)
 
 ## <a name="branch-push"></a> Testing 
 Testing push from Feature branch
