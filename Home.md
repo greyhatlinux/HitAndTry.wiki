@@ -5,6 +5,8 @@ Testing git push from local to github wiki repo
 
 2.[Citation](#citation)
 
+3.[Wiki PR](#wikipr)
+
 ## <a name="branch-push"></a> Testing 
 Testing push from Feature branch
 From local system to github
@@ -18,4 +20,8 @@ The only way to access them is via the wiki repository using whatever software y
 
 ## <a name="citation"></a> Testing citation in wiki webpage
 Given anchor tag and name="citation"
+
+## <a name="wikipr"></a> Making a PR for wiki page
+[Stack Overflow](https://stackoverflow.com/questions/10642928/how-to-pull-request-a-wiki-page-on-github)
+
 
